@@ -4,8 +4,8 @@ from pydub import AudioSegment
 import os
 
 # === Настройки ===
-BOT_TOKEN = "7982141540:AAFzWnLWSRGd_nm-pqfJOH3fBSm1mYE33Sg"  # ← вставь сюда токен Telegram-бота
-ELEVEN_API_KEY = "sk_b37cbb050b64fe7b7a0cce26f658532662ece9cf4d2f885f"  # ← вставь сюда API-ключ ElevenLabs
+BOT_TOKEN = ""  # ← вставь сюда токен Telegram-бота
+ELEVEN_API_KEY = ""  # ← вставь сюда API-ключ ElevenLabs
 
 # Инициализация клиентов
 bot = telebot.TeleBot(BOT_TOKEN)
